@@ -1,0 +1,6 @@
+[package]
+name = "meridian-station"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Local dual-link telemetry console with a suborbital flight simulator"

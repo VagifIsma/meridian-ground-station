@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>Meridian · Ground Station</title>
+<link rel="stylesheet" href="/ui.css">
+<header>
+<div class="brand"><svg width="37" height="37" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="21" cy="21" r="13"/><ellipse cx="21" cy="21" rx="22" ry="6" transform="rotate(-39 21 21)"/><circle cx="36" cy="8" r="3" fill="currentColor"/></svg>MERIDIAN <small>GROUND STATION</small></div>
+<div class="actions"><b id="mode">CONNECTING</b><span id="utc"></span><a href="/telemetry.csv">↓ &nbsp;Export CSV</a></div>
+</header>
+<main>
+<div class="toolbar">
+<div><small id="source">PAYLOAD TELEMETRY</small><h1 id="mission">Flight console</h1></div>
+<div id="missions" class="group"><button data-cmd="rocket">Rocket</button><button data-cmd="satellite">Satellite</button></div><div class="time"><small>MISSION TIME</small><strong id="clock">T+ —</strong></div>
+<div id="controls" hidden><div class="group"><button data-cmd="1">1×</button><button data-cmd="4">4×</button><button data-cmd="12">12×</button></div><button data-cmd="reset">↺ &nbsp;Restart</button></div>
+</div>
+<div class="layout">
+<section class="view">
+<div id="space"></div>
+<div class="overlay"><span class="badge" id="phase">WAITING</span><div class="group"><button id="follow" class="selected">Follow</button><button id="orbit">Trajectory</button></div></div>
+<div id="warning" hidden>NO SIGNAL</div>
+<div class="viewFoot"><span id="pos">LOCAL FRAME</span><span>Drag to orbit · Scroll to zoom</span></div>
+</section>
+<aside>
+<section class="stats"><div><small>ALTITUDE</small><strong id="alt">—</strong><em>km</em></div><div><small>VERTICAL SPEED</small><strong id="vel">—</strong><em>m/s</em></div><div><small>BATTERY</small><strong id="bat">—</strong><em>%</em></div><div><small>AVIONICS TEMP</small><strong id="temp">—</strong><em>°C</em></div></section>
+<section class="links"><div class="line"><h2>Downlink</h2><b id="signal">WAITING</b></div>
+<div id="channels"></div><div class="diagnostics"><span id="switches"></span><span id="missing"></span><span id="rejected"></span></div></section>
+</aside>
+</div>
+<div id="charts"></div>
+<section class="events"><div class="line"><h2>Event log</h2><small>UTC &nbsp; / &nbsp; THIS SESSION</small></div><div id="events"></div></section>
+<footer>MERIDIAN &nbsp; / &nbsp; C1b3r_K1ng <span>Local telemetry monitor · Receive only</span></footer>
+</main>
+<script type="module" src="/app.js"></script>
+</html>
