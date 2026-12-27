@@ -6,7 +6,7 @@ A reconstruction of a student ground-station concept, based on a description of 
 
 ## Start on Windows
 
-Extract the portable ZIP and open **Launch.cmd**. The simulation runs locally at [127.0.0.1:8765](http://127.0.0.1:8765). Keep its terminal open and use Ctrl+C to stop the server. If the browser opens before the process starts, refresh once. The Windows build is unsigned. No installer or admin rights are required.
+Open **Launch.cmd** in the project directory. A GitHub checkout or source ZIP requires Rust and a linker for the build described below. If a portable executable is already beside the launcher, it runs directly. The simulation runs locally at [127.0.0.1:8765](http://127.0.0.1:8765). Keep its terminal open and use Ctrl+C to stop the server. If the browser opens before the process starts, refresh once. The Windows build is unsigned. No installer or admin rights are required.
 
 ## Build from source
 
