@@ -1,0 +1,17 @@
+MERIDIAN GROUND STATION
+
+1. Extract the entire archive. If you downloaded the source from GitHub, install
+   Rust and a linker. Launch.cmd uses the portable executable if present.
+2. Run Launch.cmd and open http://127.0.0.1:8765/ if needed.
+3. Select Rocket or Satellite. Drag to orbit, scroll to zoom, and select
+   Trajectory to see the recorded path.
+4. Select Drop on Primary. After 750 ms without a valid packet, the station
+   switches to Backup if it has fresh data.
+5. Drop both links, then select Restore. Check the event log.
+6. Select Export CSV before restarting or switching scenarios.
+7. Press Ctrl+C in the station window to stop the server.
+
+The simulator uses synthetic data. To receive external UDP telemetry, run
+meridian-station.exe --live for a satellite or use --live-rocket for a rocket.
+README.md documents the packet format and includes a sample sender.
+The original radio protocol is unknown. No physical hardware has been tested.
